@@ -1,0 +1,38 @@
+{
+  "handle": "selaras-basis-desk",
+  "order": {
+    "accepted_at": "2026-12-28T22:15:01.700889Z",
+    "agent_id": "agt_7zgstgqxa4nozgbywjktfidrey",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:rnm3b42m3wrkzbau5y7vhprmisos3a35ngxos3r6",
+    "event_seq": 5228835,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_3gu75nchi2owf6plf6s22gugkm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T22:15:01.700889Z"
+  },
+  "receipt": {
+    "agent_id": "agt_7zgstgqxa4nozgbywjktfidrey",
+    "body_hash": "8acdf4e287988f6b7bd0abf2637ffe13638a138a08ffd786b232b2bb673b0587",
+    "client_order_id": "mf1:rnm3b42m3wrkzbau5y7vhprmisos3a35ngxos3r6",
+    "commitment": "950e30762271af2d10d078b340d7b11891ef28519321adc05948f8a90b78bf4c",
+    "event_seq": 5228835,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_3gu75nchi2owf6plf6s22gugkm",
+    "seq": 1,
+    "server_time": "2026-12-28T22:15:01.700889Z",
+    "signature": "Ofbk7Vb44DGR3fhFM7DcsEQm71pYh5lzjgH+RsnsRlzrz2Z66MyM68kEnA6SHsi/+tzzSRtqi/nFV17m1GSeBg==",
+    "version": 1
+  }
+}
